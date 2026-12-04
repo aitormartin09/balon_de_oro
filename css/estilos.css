@@ -25,6 +25,9 @@
   --borde: #cdd5cc;
 }
 
+
+
+
 * { box-sizing: border-box; }
 
 body {
@@ -50,6 +53,9 @@ a { color: var(--cesped); }
 a:hover { color: var(--cesped-oscuro); }
 
 mark { background: var(--oro-suave); padding: 0 0.3rem; }
+
+
+
 
 #cabecera {
   background: var(--cesped);
@@ -98,4 +104,151 @@ mark { background: var(--oro-suave); padding: 0 0.3rem; }
 .menu a:hover, .menu a.activo {
   background: var(--oro);
   color: var(--cesped-oscuro);
+}
+
+
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.tarjeta {
+  flex: 1 1 14rem;
+  max-width: 19rem;
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-top: 5px solid var(--oro);
+  border-radius: 6px;
+  padding: 0.75rem;
+}
+
+.tarjeta figure { margin: 0 0 0.75rem; }
+
+.tarjeta img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.tarjeta figcaption { font-weight: 600; font-size: 1rem; }
+.tarjeta p { font-size: 1rem; color: var(--gris); margin: 0; }
+
+
+
+
+.destacado {
+  background: var(--cesped);
+  color: white;
+  border-left: 10px solid var(--oro);
+  border-radius: 6px;
+  padding: 1.5rem 1.75rem;
+  margin: 1.5rem 0;
+}
+.destacado h2 { color: var(--oro); margin-top: 0; }
+.destacado p { font-size: 1.4rem; margin: 0; }
+.destacado mark { background: var(--oro); color: var(--tinta); }
+
+aside, .dato {
+  background: var(--oro-suave);
+  border-left: 5px solid var(--oro);
+  border-radius: 4px;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+aside h2, aside h3 { margin-top: 0; }
+
+details {
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  padding: 0.5rem 0.9rem;
+  margin: 0.5rem 0;
+}
+summary { cursor: pointer; font-weight: 600; }
+
+meter { width: 12rem; }
+
+.video iframe, video {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+}
+audio { width: 100%; max-width: 480px; }
+
+.tabla-scroll { overflow-x: auto; }
+.tabla-datos { width: 100%; border-collapse: collapse; }
+.tabla-datos th, .tabla-datos td {
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid var(--borde);
+  text-align: left;
+}
+.tabla-datos thead th { background: var(--cesped); color: white; }
+.tabla-datos tbody tr:nth-child(even) { background: var(--fondo); }
+
+
+
+
+fieldset {
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+legend { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.4rem; }
+label { font-weight: 600; }
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  padding: 0.5rem 0.7rem;
+  font: inherit;
+  border: 2px solid var(--borde);
+  border-radius: 4px;
+}
+
+input:focus, select:focus, textarea:focus, button:focus {
+  outline: 3px solid var(--oro);
+}
+
+button {
+  font: inherit;
+  padding: 0.6rem 1.4rem;
+  border: 2px solid var(--cesped);
+  border-radius: 2rem;
+  background: var(--cesped);
+  color: white;
+  cursor: pointer;
+}
+button:hover { background: var(--cesped-oscuro); }
+button[type="reset"] { background: transparent; color: var(--cesped); }
+
+
+
+
+@media (max-width: 640px) {
+  body { font-size: 1.05rem; }
+  h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.8rem; }
+  #contenido { padding: 0.5rem 0.75rem 2rem; }
+  #contenido section { padding: 1rem; }
+  .tarjeta { max-width: none; flex-basis: 100%; }
+  .destacado p { font-size: 1.2rem; }
+  meter { width: 8rem; }
+  button { width: 100%; margin-bottom: 0.5rem; }
+}
+
+.menu {
+    justify-content: center;
+}
+
+.menu a {
+    text-align: center;
 }
