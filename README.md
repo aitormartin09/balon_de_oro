@@ -1,6 +1,6 @@
 # Predicción Balón de Oro
 
-Web de [Aitor Martín, Mario Herrero y Sergio Ortega] para [TIC]. Predicción del Balón de Oro 2026.
+Web de Aitor Martín, Mario Herrero y Sergio Ortega para TIC. Predicción del Balón de Oro 2026.
 
 - Web publicada: [https://github.com/aitormartin09/balon_de_oro.git]
 - Trello: [https://trello.com/invite/b/6abcce9bb85b346df87a3079/ATTI656c988ab86e99a669fefb04982b4917DF4E0512/proyecto-html]
